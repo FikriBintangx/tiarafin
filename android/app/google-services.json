@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1063822375143",
+    "project_id": "iuran-rt-rw-bukit-tiara",
+    "storage_bucket": "iuran-rt-rw-bukit-tiara.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1063822375143:android:dfa3f3abbc1175daa70a42",
+        "android_client_info": {
+          "package_name": "com.example.tiara_fin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4QJg4kns5jP9LhaNW_LaoNRG3IZ7bmyM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1063822375143:android:a4f5226d070db556a70a42",
+        "android_client_info": {
+          "package_name": "com.iuranapp.iuran_rt_rw_bukit_tiara"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4QJg4kns5jP9LhaNW_LaoNRG3IZ7bmyM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,26 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+flutter_export_environment.sh
+
+# iOS / Android build
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+android/.gradle/
+android/app/build/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Env / Credentials
+.env
+firebase_options.dart
+
+# Generated
+pubspec.lock
